@@ -1,0 +1,10 @@
+/* Product Styles */
+.Product {
+  border: 1px solid black;
+  margin-bottom: 15px;
+  border-radius: 14px;
+  margin-left: 15px;
+  width: 200px;
+  height: 168px;
+  text-align: center;
+};
